@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Bible App</string>
+    <string name="app_bar_title">Bible App</string>
+
+    <!-- Content Descriptions et Libellés d'Actions -->
+    <string name="action_bookmark_desc">Ajouter aux favoris</string>
+    <string name="action_unbookmark_desc">Retirer des favoris</string>
+    <string name="action_share_desc">Partager le verset</string>
+    <string name="action_copy_desc">Copier le verset</string>
+    <string name="action_copy_button_label">Copier</string>
+    <string name="action_share_button_label">Partager</string>
+    <string name="copy_toast_message">Verset copié dans le presse-papier !</string>
+    <string name="share_chooser_title">Partager le verset via</string>
+
+    <!-- Verset 1 : Jérémie 7:7 (Obligatoire) -->
+    <string name="verse_jer_7_7_book">Jérémie</string>
+    <string name="verse_jer_7_7_reference">7:7</string>
+    <string name="verse_jer_7_7_text">Fixez vos demeures dans ce lieu, et je vous laisserai habiter dans ce pays que j\'ai donné à vos pères, d\'éternité en éternité.</string>
+    <string name="verse_jer_7_7_translation">Louis Segond 1910</string>
+
+    <!-- Verset 2 : Jean 3:16 -->
+    <string name="verse_john_3_16_book">Jean</string>
+    <string name="verse_john_3_16_reference">3:16</string>
+    <string name="verse_john_3_16_text">Car Dieu a tant aimé le monde qu\'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu\'il ait la vie éternelle.</string>
+    <string name="verse_john_3_16_translation">Louis Segond 1910</string>
+
+    <!-- Verset 3 : Psaume 23:1 -->
+    <string name="verse_psa_23_1_book">Psaumes</string>
+    <string name="verse_psa_23_1_reference">23:1</string>
+    <string name="verse_psa_23_1_text">L\'Éternel est mon berger: je ne manquerai de rien.</string>
+    <string name="verse_psa_23_1_translation">Louis Segond 1910</string>
+
+    <!-- Verset 4 : Philippiens 4:13 -->
+    <string name="verse_phi_4_13_book">Philippiens</string>
+    <string name="verse_phi_4_13_reference">4:13</string>
+    <string name="verse_phi_4_13_text">Je puis tout par celui qui me fortifie.</string>
+    <string name="verse_phi_4_13_translation">Louis Segond 1910</string>
+
+    <!-- Verset 5 : Proverbes 3:5 -->
+    <string name="verse_pro_3_5_book">Proverbes</string>
+    <string name="verse_pro_3_5_reference">3:5</string>
+    <string name="verse_pro_3_5_text">Confie-toi en l\'Éternel de tout ton cœur, et ne t\'appuie pas sur ton intelligence.</string>
+    <string name="verse_pro_3_5_translation">Louis Segond 1910</string>
+</resources>
