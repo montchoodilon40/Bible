@@ -13,6 +13,5 @@
 .externalNativeBuild
 .cxx
 local.properties
-/app/src/main/java/com/example/bible/ui/molecules/
-/app/src/main/java/com/example/bible/ui/theme/
+
 
